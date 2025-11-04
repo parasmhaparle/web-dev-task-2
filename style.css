@@ -1,0 +1,115 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f7fa;
+  color: #333;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2b7a78;
+  color: white;
+  padding: 1rem 2rem;
+}
+
+.navbar nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.navbar nav a:hover {
+  text-decoration: underline;
+}
+
+
+.grid-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+.grid-box {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+.contact-section {
+  background: #def2f1;
+  padding: 2rem;
+}
+.contact-section form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+.contact-section input,
+textarea,
+button {
+  margin: 0.5rem 0;
+  padding: 0.8rem;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+.contact-section button {
+  background: #2b7a78;
+  color: white;
+  cursor: pointer;
+}
+.contact-section button:hover {
+  background: #205e5b;
+}
+
+
+.todo-section {
+  padding: 2rem;
+  background: #feffff;
+}
+.todo-container {
+  max-width: 400px;
+  margin: auto;
+}
+#addTask {
+  background: #3aafa9;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#addTask:hover {
+  background: #2b7a78;
+}
+#taskList {
+  list-style: none;
+  padding: 0;
+}
+#taskList li {
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 5px 0;
+  padding: 0.7rem;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+#taskList li button {
+  background: #fe5f55;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 0.3rem 0.6rem;
+}
+#taskList li button:hover {
+  background: #e63946;
+}
+
